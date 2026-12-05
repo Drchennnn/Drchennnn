@@ -16,8 +16,6 @@ I focus on backend development, AI agents, and LLM-based automation, with an int
 
 Find me here:
 
-- 📺 **Bilibili**: [space.bilibili.com/32234091](https://space.bilibili.com/32234091)
-
 - 📧 **Mail**: [Benyichen2-c@my.cityu.edu.hk](mailto:Benyichen2-c@my.cityu.edu.hk)
 
 <br clear="both">
